@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+*.bak
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+out/
+local/
+*.guard-*
